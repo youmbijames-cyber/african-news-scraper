@@ -1,0 +1,5 @@
+aiohttp==3.9.3
+beautifulsoup4==4.12.3
+click==8.1.7
+rich==13.7.0
+lxml==5.1.0
